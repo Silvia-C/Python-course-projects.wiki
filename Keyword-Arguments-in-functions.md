@@ -1,4 +1,4 @@
-# def traduzione(word, *arguments, **keywords):
+def traduzione(word, *arguments, **keywords):
     print("-- How do you say", word, "in Italian?")
     print("--hmmm ", word, "...")
     for arg in arguments:
